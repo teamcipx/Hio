@@ -1,0 +1,7 @@
+{
+  "name": "EarnFlow Pro",
+  "description": "A premium rewards and earning platform where users can complete tasks, invite friends, and track their progress with AI-powered earning insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
